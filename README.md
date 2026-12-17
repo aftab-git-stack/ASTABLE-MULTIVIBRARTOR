@@ -163,15 +163,14 @@ $$R_A=7.2k\Omega$$
 
 ### ASTABLE MULTIVIBRATOR:
 
-<img width="836" height="1600" alt="image" src="https://github.com/user-attachments/assets/013d35d8-d993-4296-a375-aa3a7d552b46" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/67618eb8-aa9d-4997-91c2-e733c75f929f" />
+
 
 ---
 ## PRACTICAL GRAPH :
-<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/fc69bbb2-28c7-4208-b18e-0e1e2a29f3b0" />
-
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/83fc03b1-0dce-41a2-a7cb-9d8037fded00" />
 
 ---
-### SIMULATION OUTPUT AND GRAPH USING LT SPICE
 ## RESULT:
 Thus the Astable  multivibrator is designed using 555 Timer.
 
